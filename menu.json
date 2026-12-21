@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:25:05.650Z",
+  "generatedAt": "2026-12-21T16:45:43.048Z",
   "restaurants": {
     "bricks": {
       "name": "Bricks Eatery",
@@ -9,104 +9,59 @@
           {
             "label": "Green",
             "price": "120:- ink. Kaffe",
-            "desc": "Ramen med bakat ägg, tofu, svamp, salladslök, äggnudlar, noori, chili och koriander"
+            "desc": "Pasta med svampsås, lagrad ost, gröna bönor och purjolök"
           },
           {
             "label": "Local",
             "price": "120:- ink. Kaffe",
-            "desc": "Färsbiffar med rostad potatis, whiskeysås, rostad zucchinin, champinjoner, rödlök och kruspersilja"
+            "desc": "Kålpudding med gräddsås, potatis, spetskål, kruspersilja och rädisa"
           },
           {
             "label": "World wide",
             "price": "120:- ink. Kaffe",
-            "desc": "Grön thaicurry med kyckling, kokosmjölk, grönsaker, ris, koriander och lime"
+            "desc": "Kyckling med jordnötssås, ris, rostade grönsaker, böngroddar, vårlök och chili"
           }
         ],
         "Tisdag": [
           {
             "label": "Green",
             "price": "120:- ink. Kaffe",
-            "desc": "Pasta med rostad tomatsås, burrata, basilika, citron och ruccola"
+            "desc": "Indisk curry med linser, paprika, lök och blomkål, kokosmjölk ris, papadums och yoghurt"
           },
           {
             "label": "Local",
             "price": "120:- ink. Kaffe",
-            "desc": "Schnitzel med rostad potatis, skysås, sardell/citron kryddsmör, ärtor, kål och persilja"
-          },
-          {
-            "label": "Pizza",
-            "price": "120:- ink. Kaffe",
-            "desc": "Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök"
+            "desc": "Pepparstekt “Black Angus Flap Steak” med klyftpotatis, bearnaisesås, bakad tomat och persilja"
           }
         ],
         "Onsdag": [
           {
-            "label": "Green",
-            "price": "120:- ink. Kaffe",
-            "desc": "Krispig getost med bulgursallad, valnötter, örtmarinerad gurka, soltorkad tomat och picklad lök"
-          },
-          {
-            "label": "Local",
-            "price": "120:- ink. Kaffe",
-            "desc": "Helstekt fläskytterfilé med dragonsås, potatisstomp, gröna bönor och morot"
-          },
-          {
-            "label": "World wide",
-            "price": "120:- ink. Kaffe",
-            "desc": "Asiatiska fiskfärsbiffar med stekt ris, broccoli, gurka, wakame, chili och jordnötter"
-          },
-          {
-            "label": "Pizza",
-            "price": "120:- ink. Kaffe",
-            "desc": "Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök"
+            "label": null,
+            "price": null,
+            "desc": "Jul stängt"
           }
         ],
         "Torsdag": [
           {
-            "label": "Green",
-            "price": "120:- ink. Kaffe",
-            "desc": "Indisk \"palak paneer\" med ris, krämig ost, tomat, lök, koriander och naanbröd"
-          },
-          {
-            "label": "Local",
-            "price": "120:- ink. Kaffe",
-            "desc": "BBQ- kycklingklubbfile med coleslaw, timjanrostad potatis, majs, vårlök, tomat och chili"
-          },
-          {
-            "label": "Pizza",
-            "price": "120:- ink. Kaffe",
-            "desc": "Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök"
-          },
-          {
             "label": null,
             "price": null,
-            "desc": "Äppelpaj"
-          },
-          {
-            "label": null,
-            "price": null,
-            "desc": "Vi bjuder våra lunchgäster på äppelpaj med vaniljgrädde"
+            "desc": "Jul stängt"
           }
         ],
         "Fredag": [
           {
-            "label": "Green",
-            "price": "120:- ink. Kaffe",
-            "desc": "Tacolasagne med keso, vegofärs, lök, ost, nachos, tomat och avokadokräm"
+            "label": null,
+            "price": null,
+            "desc": "Jul stängt"
           },
           {
-            "label": "Local",
-            "price": "120:- ink. Kaffe",
-            "desc": "Pulled pork burgare med jalapenomajonnäs, bönor, krossade nachos, picklad lök och sallad"
-          },
-          {
-            "label": "World wide",
-            "price": "120:- ink. Kaffe",
-            "desc": "Spicy beef med ostronsås, nudelsallad, böngroddar, morot, stekt ägg och sesam"
+            "label": null,
+            "price": null,
+            "desc": "Åter på plats igen torsdagen 7:e Jan"
           }
         ]
       },
-      "updatedAt": "2026-12-15T03:25:03.751Z"
+      "updatedAt": "2026-12-21T16:45:41.607Z"
     },
     "eatery": {
       "name": "Eatery Lund",
@@ -218,49 +173,39 @@
           {
             "label": null,
             "price": null,
-            "desc": ":Kamben – julmust & ingefäraglaze – rostad potatis – aioli – picklad kål – grönkål"
+            "desc": "Brässerat Högrev – gul chilimajo – rostad lök – pickles – rostad palsternacka – sky – kokt potatis"
           }
         ],
         "Tisdag": [
           {
             "label": null,
             "price": null,
-            "desc": ":Kalvgryta i dill – kokt potatis – rostad morot – pickles – rostad lök – dill"
+            "desc": "Råbiff – Oxtartar – dijonaise – krispig lök – rostad gulbeta – cornichons – örter"
           }
         ],
         "Onsdag": [
           {
             "label": null,
             "price": null,
-            "desc": ":"
-          },
-          {
-            "label": null,
-            "price": null,
-            "desc": "Nattbakat högrev – bearnaisemajonnäs – rostad blomkål – potatis – skysås – pickles – dill"
+            "desc": "Julstängt till den 6/1"
           }
         ],
         "Torsdag": [
           {
             "label": null,
             "price": null,
-            "desc": ":Oxtartar – citronaioli – dragonpicklad fänkål – rostad broccoli – rostade pumpakärnor – dill"
+            "desc": "Julstängt till den 6/1"
           }
         ],
         "Fredag": [
           {
             "label": null,
             "price": null,
-            "desc": ":"
-          },
-          {
-            "label": null,
-            "price": null,
-            "desc": "Ryggbiff – lök x3 – steksky – saltgurka – rostad potatis"
+            "desc": "Julstängt till den 6/1"
           }
         ]
       },
-      "updatedAt": "2026-12-15T03:25:05.649Z"
+      "updatedAt": "2026-12-21T16:45:43.048Z"
     }
   }
 }
