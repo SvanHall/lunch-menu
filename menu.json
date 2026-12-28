@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:45:43.048Z",
+  "generatedAt": "2026-12-28T17:37:48.878Z",
   "restaurants": {
     "bricks": {
       "name": "Bricks Eatery",
@@ -61,7 +61,7 @@
           }
         ]
       },
-      "updatedAt": "2026-12-21T16:45:41.607Z"
+      "updatedAt": "2026-12-28T17:37:47.431Z"
     },
     "eatery": {
       "name": "Eatery Lund",
@@ -205,7 +205,7 @@
           }
         ]
       },
-      "updatedAt": "2026-12-21T16:45:43.048Z"
+      "updatedAt": "2026-12-28T17:37:48.877Z"
     }
   }
 }
